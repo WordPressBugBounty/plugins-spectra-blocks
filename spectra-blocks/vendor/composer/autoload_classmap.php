@@ -128,5 +128,6 @@ return array(
     'Spectra\\Analytics\\BlockUsageTracker' => $baseDir . '/includes/Analytics/class-block-usage-tracker.php',
     'Spectra\\Analytics\\EventTracker' => $baseDir . '/includes/Analytics/class-event-tracker.php',
     'Spectra\\Analytics\\Events' => $baseDir . '/includes/Analytics/class-events.php',
+    'Spectra\\Analytics\\IncrementalBlockTracker' => $baseDir . '/includes/Analytics/class-incremental-block-tracker.php',
     'Spectra_CSS_Generator' => $baseDir . '/includes/utils.php',
 );

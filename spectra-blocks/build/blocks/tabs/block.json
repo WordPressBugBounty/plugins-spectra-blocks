@@ -94,11 +94,11 @@
     }
   },
   "editorScript": "file:./index.js",
-  "editorStyle": "file:./index.css",
-  "style": [
-    "file:./style-index.css",
+  "editorStyle": [
+    "file:./index.css",
     "spectra-blocks-components-variation-picker"
   ],
+  "style": "file:./style-index.css",
   "viewScriptModule": "file:./view.js",
   "providesContext": {
     "spectra/tabs/currentTab": "currentTab",

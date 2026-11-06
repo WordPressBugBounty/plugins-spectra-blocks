@@ -96,11 +96,11 @@
     }
   },
   "editorScript": "file:./index.js",
-  "editorStyle": "file:./index.css",
-  "style": [
-    "file:./style-index.css",
+  "editorStyle": [
+    "file:./index.css",
     "spectra-blocks-components-icon-picker"
   ],
+  "style": "file:./style-index.css",
   "render": "file:./view.php",
   "viewScriptModule": "file:./view.js",
   "providesContext": {

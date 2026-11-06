@@ -3,7 +3,7 @@
         'name' => 'brainstormforce/spectra-blocks',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '7cf03f2d2d81c81a0f6a045de11d9f61ab45623a',
+        'reference' => '37a65cdf2127b34bf0558ff473aa79e67a102a81',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -66,7 +66,7 @@
         'brainstormforce/spectra-blocks' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '7cf03f2d2d81c81a0f6a045de11d9f61ab45623a',
+            'reference' => '37a65cdf2127b34bf0558ff473aa79e67a102a81',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

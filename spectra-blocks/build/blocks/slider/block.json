@@ -215,12 +215,12 @@
   ],
   "editorStyle": [
     "spectra-blocks-swiper-style",
-    "file:./index.css"
+    "file:./index.css",
+    "spectra-blocks-components-icon-picker"
   ],
   "style": [
     "file:./style-index.css",
-    "spectra-blocks-common",
-    "spectra-blocks-components-icon-picker"
+    "spectra-blocks-common"
   ],
   "render": "file:./view.php",
   "viewScript": [

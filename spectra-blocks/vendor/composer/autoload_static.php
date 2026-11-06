@@ -159,6 +159,7 @@ class ComposerStaticInit5b4d0212305c95e6d8dece4f7bc3fb46
         'Spectra\\Analytics\\BlockUsageTracker' => __DIR__ . '/../..' . '/includes/Analytics/class-block-usage-tracker.php',
         'Spectra\\Analytics\\EventTracker' => __DIR__ . '/../..' . '/includes/Analytics/class-event-tracker.php',
         'Spectra\\Analytics\\Events' => __DIR__ . '/../..' . '/includes/Analytics/class-events.php',
+        'Spectra\\Analytics\\IncrementalBlockTracker' => __DIR__ . '/../..' . '/includes/Analytics/class-incremental-block-tracker.php',
         'Spectra_CSS_Generator' => __DIR__ . '/../..' . '/includes/utils.php',
     );
 
