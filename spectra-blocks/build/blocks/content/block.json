@@ -149,8 +149,8 @@
       "type": "number"
     },
     "htmlAttributes": {
-      "type": "object",
-      "default": {}
+      "type": "array",
+      "default": []
     }
   }
 }

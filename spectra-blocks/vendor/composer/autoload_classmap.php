@@ -75,6 +75,7 @@ return array(
     'SpectraBlocks\\Extensions\\BlockJsCompiler' => $baseDir . '/includes/Extensions/class-block-js-compiler.php',
     'SpectraBlocks\\Extensions\\DisplayConditions' => $baseDir . '/includes/Extensions/class-display-conditions.php',
     'SpectraBlocks\\Extensions\\FontAwesomeIcons' => $baseDir . '/includes/Extensions/class-font-awesome-icons.php',
+    'SpectraBlocks\\Extensions\\HtmlAttributes' => $baseDir . '/includes/Extensions/class-html-attributes.php',
     'SpectraBlocks\\Extensions\\ImageMask' => $baseDir . '/includes/Extensions/class-image-mask.php',
     'SpectraBlocks\\Extensions\\ResponsiveConditions' => $baseDir . '/includes/Extensions/class-responsive-conditions.php',
     'SpectraBlocks\\Extensions\\ResponsiveControls' => $baseDir . '/includes/Extensions/class-responsive-controls.php',

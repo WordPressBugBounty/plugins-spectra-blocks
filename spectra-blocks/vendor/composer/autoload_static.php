@@ -106,6 +106,7 @@ class ComposerStaticInit5b4d0212305c95e6d8dece4f7bc3fb46
         'SpectraBlocks\\Extensions\\BlockJsCompiler' => __DIR__ . '/../..' . '/includes/Extensions/class-block-js-compiler.php',
         'SpectraBlocks\\Extensions\\DisplayConditions' => __DIR__ . '/../..' . '/includes/Extensions/class-display-conditions.php',
         'SpectraBlocks\\Extensions\\FontAwesomeIcons' => __DIR__ . '/../..' . '/includes/Extensions/class-font-awesome-icons.php',
+        'SpectraBlocks\\Extensions\\HtmlAttributes' => __DIR__ . '/../..' . '/includes/Extensions/class-html-attributes.php',
         'SpectraBlocks\\Extensions\\ImageMask' => __DIR__ . '/../..' . '/includes/Extensions/class-image-mask.php',
         'SpectraBlocks\\Extensions\\ResponsiveConditions' => __DIR__ . '/../..' . '/includes/Extensions/class-responsive-conditions.php',
         'SpectraBlocks\\Extensions\\ResponsiveControls' => __DIR__ . '/../..' . '/includes/Extensions/class-responsive-controls.php',
