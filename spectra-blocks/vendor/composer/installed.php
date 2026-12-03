@@ -3,7 +3,7 @@
         'name' => 'brainstormforce/spectra-blocks',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '48f32b02fb09450bff535a2cb307ebb0210739d9',
+        'reference' => '03759f17fc76e7a731868ad8c7ec51f65f65218c',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -37,7 +37,7 @@
         'brainstormforce/gutenberg-templates' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '8bcf81d3cc8c59bde2bfea5b53b06c284506c623',
+            'reference' => '4bde5fbe46d28aea85e36aee9cb7347fb0b7952c',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../lib/gutenberg-templates',
             'aliases' => array(
@@ -66,7 +66,7 @@
         'brainstormforce/spectra-blocks' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '48f32b02fb09450bff535a2cb307ebb0210739d9',
+            'reference' => '03759f17fc76e7a731868ad8c7ec51f65f65218c',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
