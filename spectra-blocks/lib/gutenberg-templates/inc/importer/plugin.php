@@ -1194,6 +1194,11 @@ class Plugin {
 			return;
 		}
 
+		// Widgets editors must not load wp-editor; the Design Library is not used there.
+		if ( in_array( $current_screen->id, array( 'widgets', 'customize' ), true ) ) {
+			return;
+		}
+
 		$is_white_label = $this->is_white_label();
 
 		if ( $is_white_label ) {
